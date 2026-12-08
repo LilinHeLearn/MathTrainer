@@ -1,0 +1,7 @@
+{
+  "packs": [
+    {"name": "Fractions warm-up", "level": "General", "file": "general/fractions-warmup.txt", "description": "5 starter problems", "updated": "2026-12-06"},
+    {"name": "Sprint warm-up", "level": "MATHCOUNTS", "file": "mathcounts/sprint-warmup.txt", "description": "5 starter problems", "updated": "2026-12-06"},
+    {"name": "AMC 8 practice set 1", "level": "AMC 8", "file": "amc8/practice-set-1.json", "description": "3 starter problems (JSON example)", "updated": "2026-12-06"}
+  ]
+}

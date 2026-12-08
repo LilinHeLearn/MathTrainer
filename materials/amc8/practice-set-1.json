@@ -1,0 +1,11 @@
+{
+  "level": "AMC 8",
+  "problems": [
+    {"topic": "Arithmetic", "q": "What is $2^5 - 5^2$?", "choices": ["5", "6", "7", "8", "9"], "answer": "C",
+     "solution": "2^5 = 32 and 5^2 = 25, so the difference is 7."},
+    {"topic": "Geometry", "q": "A rectangle has length 8 and width 6. How long is its diagonal?", "choices": ["9", "10", "12", "14", "48"], "answer": "B",
+     "solution": "By the Pythagorean theorem the diagonal is √(64 + 36) = √100 = 10."},
+    {"topic": "Number theory", "q": "How many positive divisors does 36 have?", "choices": ["6", "8", "9", "10", "12"], "answer": "C",
+     "solution": "36 = 2²·3², so it has (2+1)(2+1) = 9 divisors."}
+  ]
+}

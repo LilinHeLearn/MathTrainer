@@ -1,0 +1,22 @@
+Level: MATHCOUNTS
+Topic: Sprint warm-up
+
+Q1: What is the sum of the first 10 positive odd integers?
+Answer: 100
+Solution: 1 + 3 + … + 19 = 10² = 100.
+
+Q2: How many positive two-digit integers are multiples of 7?
+Answer: 13
+Solution: They are 7 × 2 = 14 up to 7 × 14 = 98, so k runs from 2 to 14: 13 numbers.
+
+Q3: A shirt costs $24 after a 20% discount. What was the original price, in dollars?
+Answer: 30
+Solution: 80% of the price is $24, so the price is 24 ÷ 0.8 = $30.
+
+Q4: What is the least common multiple of 12 and 18?
+Answer: 36
+Solution: 12 = 2²·3 and 18 = 2·3², so the LCM is 2²·3² = 36.
+
+Q5: The mean of 4, 8 and x is 7. What is x?
+Answer: 9
+Solution: The three numbers add to 3 × 7 = 21, so x = 21 − 4 − 8 = 9.
